@@ -34,18 +34,26 @@ nav a:hover{background:#000;color:var(--y)}
 /* ---------- HERO ---------- */
 .hero{padding:clamp(40px,7vw,90px) 0 0;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,60px);align-items:center}
-.hero h1{font-size:clamp(54px,11vw,160px);line-height:.9}
+.hero h1{font-size:clamp(46px,6.6vw,96px);line-height:.95}
 .hero h1 span{display:block}
 .hero h1 .a{color:#fff}
 .hero h1 .b{color:var(--y)}
 .hero .lede{margin-top:28px;max-width:34em;color:var(--mut);font-size:clamp(17px,1.6vw,21px)}
 .hero .lede b{color:#fff}
 .logo{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 0 60px rgba(255,210,31,.25))}
-.trail{display:block;width:100%;height:auto;margin-top:clamp(24px,4vw,50px)}
-.trail use{fill:var(--y);opacity:0;animation:step .5s ease-out forwards;animation-delay:calc(var(--i)*.28s + .3s)}
+.trail{display:block;width:100%;height:auto;margin-top:clamp(24px,4vw,50px);padding-bottom:clamp(8px,2vw,20px)}
+.trail use{fill:var(--y);opacity:0;animation:step .5s ease-out forwards;animation-delay:calc(var(--i)*.22s + .3s)}
 @keyframes step{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
 .trail use{transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:reduce){.trail use{animation:none;opacity:1}html{scroll-behavior:auto}}
+
+/* ---------- FOUNDERS ---------- */
+.founders{padding:clamp(48px,7vw,90px) 0 clamp(48px,7vw,90px);border-top:3px solid var(--y)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:clamp(16px,3vw,32px)}
+.fcard .photo{aspect-ratio:4/5;transform:none!important}
+.fcard h3{font-size:clamp(26px,3vw,36px);color:var(--y);margin-top:14px}
+.fcard .role{font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#ddd;margin-top:6px}
+.fcard p{color:var(--mut);font-size:16px;margin-top:6px}
 
 /* ---------- QUOTE ---------- */
 .quote{background:var(--y);color:#000;padding:clamp(48px,8vw,100px) 0}
@@ -130,9 +138,9 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="foot" viewBox="0 0 40 96">
-      <ellipse cx="20" cy="28" rx="15" ry="27"/>
-      <ellipse cx="20" cy="75" rx="10.5" ry="15"/>
+    <symbol id="foot" viewBox="0 0 96 40">
+      <ellipse cx="68" cy="20" rx="27" ry="15"/>
+      <ellipse cx="21" cy="20" rx="15" ry="10.5"/>
     </symbol>
   </defs>
 </svg>
@@ -141,8 +149,10 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
   <div class="wrap">
     <b>Sole Purpose</b>
     <div>
+      <a href="#founders">Founders</a>
       <a href="#numbers">Impact</a>
       <a href="#projects">Projects</a>
+      <a href="#voices">Voices</a>
       <a href="#ncss">National stage</a>
       <a href="#wonder">The shoes</a>
       <a href="#partners">Partners</a>
@@ -153,48 +163,86 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1><span class="a">Good</span><span class="a">Trouble,</span><span class="b">Necessary</span><span class="b">Trouble.</span></h1>
-      <p class="lede"><b>Sole Purpose: The Good Trouble Project</b> is a student team at Innovation Academy. We study the Civil Rights Movement, and how one person can make a difference, through the life of Congressman John Lewis.</p>
+      <h1><span class="a">Sole Purpose:</span><span class="b">The Good Trouble</span><span class="b">Project</span></h1>
+      <p class="lede">We are a design team at <b>Innovation Academy</b> examining the Civil Rights Movement and how one person can make a difference. We identify “Good Trouble” and build a legacy rooted in the life of Congressman John Lewis and the impact of the individual.</p>
     </div>
 
     <!-- LOGO -->
     <svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Sole Purpose: The Good Trouble Project logo">
-      <defs><path id="arc" d="M 40 150 A 110 110 0 0 1 260 150"/></defs>
-      <circle cx="150" cy="150" r="148" fill="#FFD21F"/>
-      <text font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="35" letter-spacing="8" fill="#000"><textPath href="#arc" startOffset="50%" text-anchor="middle">SOLE PURPOSE</textPath></text>
-      <text x="150" y="104" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="11" fill="#000">The Good Trouble Project</text>
-      <circle cx="150" cy="152" r="52" fill="#000"/>
+      <defs>
+        <path id="arc" d="M 41.8 179 A 112 112 0 1 1 262 150"/>
+        <path id="arc2" d="M 65 172.8 A 88 88 0 1 1 238 150"/>
+      </defs>
+      <circle cx="150" cy="150" r="144" fill="#FFD21F"/>
+      <rect x="150" y="150" width="150" height="150" fill="#000"/>
+      <text font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="32" letter-spacing="5" fill="#000"><textPath href="#arc" startOffset="50%" text-anchor="middle">SOLE PURPOSE</textPath></text>
+      <text font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="11.5" fill="#000"><textPath href="#arc2" startOffset="50%" text-anchor="middle">The Good Trouble Project</textPath></text>
+      <circle cx="150" cy="150" r="62" fill="#000"/>
+      <circle cx="150" cy="150" r="53" fill="none" stroke="#FFD21F" stroke-width="3"/>
       <g fill="#FFD21F">
-        <path d="M150 113 a22 22 0 0 1 22 22 h-44 a22 22 0 0 1 22 -22z"/>
-        <rect x="149" y="104" width="2" height="10"/>
-        <rect x="124" y="137" width="52" height="4"/>
-        <rect x="128" y="143" width="5" height="16"/><rect x="138" y="143" width="5" height="16"/>
-        <rect x="157" y="143" width="5" height="16"/><rect x="167" y="143" width="5" height="16"/>
-        <rect x="122" y="161" width="56" height="4"/>
+        <path d="M150 118 a22 22 0 0 1 22 22 h-44 a22 22 0 0 1 22 -22z"/>
+        <rect x="149" y="109" width="2" height="10"/>
+        <rect x="124" y="140" width="52" height="4"/>
+        <rect x="128" y="146" width="5" height="15"/><rect x="138" y="146" width="5" height="15"/>
+        <rect x="157" y="146" width="5" height="15"/><rect x="167" y="146" width="5" height="15"/>
+        <rect x="122" y="163" width="56" height="4"/>
       </g>
-      <g font-family="Arial Black,Impact,sans-serif" font-size="15" fill="#000" text-anchor="middle">
-        <text x="168" y="224" transform="rotate(10 168 224)">“GOOD TROUBLE,</text>
-        <text x="168" y="242" transform="rotate(10 168 242)">NECESSARY TROUBLE.”</text>
+      <g transform="rotate(-20 232 238)" font-family="Anton,Impact,sans-serif" text-anchor="middle">
+        <text x="232" y="222" font-size="16" fill="#fff" textLength="96" lengthAdjust="spacingAndGlyphs">“GOOD TROUBLE,</text>
+        <text x="232" y="240" font-size="16" fill="#fff" textLength="108" lengthAdjust="spacingAndGlyphs">NECESSARY TROUBLE.”</text>
+        <text x="232" y="254" font-size="8" fill="#FFD21F" textLength="92" lengthAdjust="spacingAndGlyphs">~ CONGRESSMAN JOHN LEWIS</text>
       </g>
     </svg>
   </div>
 
-  <!-- footprints walk across -->
-  <div class="wrap">
-    <svg class="trail" viewBox="0 0 1000 90" aria-hidden="true">
-      <use href="#foot" style="--i:0" x="10"  y="8"  width="24" height="58" transform="rotate(90 22 37)"/>
-      <use href="#foot" style="--i:1" x="105" y="40" width="24" height="58" transform="rotate(90 117 69)"/>
-      <use href="#foot" style="--i:2" x="200" y="8"  width="24" height="58" transform="rotate(90 212 37)"/>
-      <use href="#foot" style="--i:3" x="295" y="40" width="24" height="58" transform="rotate(90 307 69)"/>
-      <use href="#foot" style="--i:4" x="390" y="8"  width="24" height="58" transform="rotate(90 402 37)"/>
-      <use href="#foot" style="--i:5" x="485" y="40" width="24" height="58" transform="rotate(90 497 69)"/>
-      <use href="#foot" style="--i:6" x="580" y="8"  width="24" height="58" transform="rotate(90 592 37)"/>
-      <use href="#foot" style="--i:7" x="675" y="40" width="24" height="58" transform="rotate(90 687 69)"/>
-      <use href="#foot" style="--i:8" x="770" y="8"  width="24" height="58" transform="rotate(90 782 37)"/>
-      <use href="#foot" style="--i:9" x="865" y="40" width="24" height="58" transform="rotate(90 877 69)"/>
-    </svg>
-  </div>
+  <!-- footprints walk across the full row -->
+  <svg class="trail" viewBox="0 0 1000 76" aria-hidden="true">
+      <use href="#foot" style="--i:0" x="0.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:1" x="62.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:2" x="125.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:3" x="187.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:4" x="250.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:5" x="312.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:6" x="375.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:7" x="437.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:8" x="500.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:9" x="562.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:10" x="625.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:11" x="687.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:12" x="750.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:13" x="812.5" y="46" width="56" height="23"/>
+      <use href="#foot" style="--i:14" x="875.0" y="6" width="56" height="23"/>
+      <use href="#foot" style="--i:15" x="937.5" y="46" width="56" height="23"/>
+  </svg>
 </header>
+
+<section class="founders" id="founders">
+  <div class="wrap">
+    <h2 class="sec-title">Meet the Founders</h2>
+    <p class="sec-sub">Sole Purpose started with a small group of Innovation Academy students and grew to over 40 members in under a year.</p>
+    <!-- Duplicate or delete a .fcard per founder. Swap the .photo text for <img src="name.jpg" alt="Name"> -->
+    <div class="fgrid">
+      <div class="fcard">
+        <div class="photo">Photo</div>
+        <h3>Founder Name</h3>
+        <div class="role">Co-Founder</div>
+        <p>One or two sentences: their why, and what they started this for.</p>
+      </div>
+      <div class="fcard">
+        <div class="photo">Photo</div>
+        <h3>Founder Name</h3>
+        <div class="role">Co-Founder</div>
+        <p>One or two sentences: their why, and what they started this for.</p>
+      </div>
+      <div class="fcard">
+        <div class="photo">Photo</div>
+        <h3>Founder Name</h3>
+        <div class="role">Co-Founder</div>
+        <p>One or two sentences: their why, and what they started this for.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="quote" aria-label="John Lewis quote">
   <div class="wrap">
@@ -244,10 +292,19 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
     <div class="group">
       <h3>Museums &amp; History</h3>
       <div>
-        <div class="item"><h4><mark>Atlanta History Center</mark></h4><p>We reviewed materials for self-guided tours, created games and activities, and pitched them to the Head of Education, who loved the ideas. Now we're student consultants on the new Civil Rights exhibit, and we'll volunteer on MLK Jr. Day, where the Center wants to use our 3D-printed shoes and handout as the activity.</p></div>
-        <div class="item"><h4><mark>Oakland Cemetery to Sweet Auburn</mark></h4><p>On 11/13 we toured Oakland Cemetery, then walked Auburn Market and Sweet Auburn, ending at the MLK Jr. site. Every stop focused on the impact of the individual.</p></div>
-        <div class="item"><h4><mark>Smithsonian: Democracy in Dialogue</mark></h4><p>With Dunbar High School in Washington, D.C., we compared the Civil Rights Movements in Atlanta and D.C. We also researched the historic Bailey Johnson School with the Smithsonian Atlanta Regional Council.</p></div>
-        <div class="item"><h4><mark>Roswell Historical Society</mark></h4><p>We partnered on museum renovations.</p></div>
+        <div class="item"><h4><mark>Atlanta History Center</mark></h4><p>We visited the new <i>Gatheround</i> exhibit during the Center’s centennial year. We reviewed materials for the self-guided tour, created games and activities, and pitched them to the Head of Education, who loved the ideas. Now we're student consultants on the new Civil Rights exhibit, and we'll volunteer on MLK Jr. Day, where the Center wants to use our 3D-printed shoes and handout as the activity.</p></div>
+        <div class="item"><h4><mark>Oakland Cemetery to Sweet Auburn</mark></h4><p>On 11/13 we toured Oakland Cemetery, then walked Auburn Market and Sweet Auburn, ending at the MLK Jr. site. Every stop focused on the impact of the individual. The “Roots of Resistance” tour covered changemakers like the Atlanta Washerwomen Strike, Selena Sloan Butler, and Maynard Jackson. In Sweet Auburn we passed Big Bethel AME, the John Lewis mural and SNCC headquarters, SCLC headquarters, and Ebenezer Baptist Church.</p></div>
+        <div class="item"><h4><mark>Smithsonian: Democracy in Dialogue</mark></h4><p>With Dunbar High School in Washington, D.C., we compared the Civil Rights Movements in Atlanta and D.C. through Teams meetings, a postcard and package exchange, civil rights museum field trips, and the musical Young John Lewis. We also researched the historic Bailey Johnson School with the Smithsonian Atlanta Regional Council.</p></div>
+        <div class="item"><h4><mark>Roswell Historical Society</mark></h4><p>We partnered with the Society on museum renovations.</p></div>
+      </div>
+    </div>
+
+    <div class="group" id="voices">
+      <h3>Voices</h3>
+      <div>
+        <div class="item"><h4><mark>Charles A. Black</mark></h4><p>On August 14, the president of the Atlanta Student Movement spoke to Innovation Academy students. He told us about leading protests that helped end segregation in Atlanta, and about marching and being arrested with MLK Jr. and John Lewis. His message: one person can make a difference.</p></div>
+        <div class="item"><h4><mark>Dr. Nefertari Yancie</mark></h4><p>The Kennesaw State University professor joined our September 4 meeting and asked us: what is your WHY? She’s coming back in the spring to help us read <i>March</i>, John Lewis’s graphic-novel series about the Civil Rights Movement.</p></div>
+        <div class="item"><h4><mark>Walk in your own path</mark></h4><p>Our guiding question from Democracy in Dialogue: as we celebrate 250 years of democracy, how can you walk in the path of Good Trouble and positively impact your community?</p></div>
       </div>
     </div>
   </div>
@@ -262,7 +319,8 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
     <div>
       <p>We were picked for a 50-minute presentation at the National Council for the Social Studies conference, representing Fulton County Schools on the national stage.</p>
       <p>We're sharing how we built a new way of learning, and how teachers across the country can do the same.</p>
-      <p>Also: we were featured in the August 2026 issue of Roswell City Life Style magazine.</p>
+      <p>Our session ties together the Smithsonian’s Democracy in Dialogue, 250 years of American democracy, and the conference theme, Social Studies 365. Teachers will try our See, Feel, Think, Wonder activity and our Legacy Shoes.</p>
+      <p>Also: we were featured in the <a href="https://citylifestyle.com/roswellga/issues/2026-08" target="_blank" rel="noopener">August 2026 issue of Roswell City Life Style</a> magazine.</p>
     </div>
   </div>
 </section>
@@ -270,7 +328,7 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
 <section class="sftw" id="wonder">
   <div class="wrap">
     <h2 class="sec-title">Walk in these shoes</h2>
-    <p class="sec-sub">We 3D-printed the shoes Dr. Ralph Abernathy wore during the Civil Rights Movement. Look at them, then answer these.</p>
+    <p class="sec-sub">We 3D-printed the shoes Dr. Ralph Abernathy wore during the Civil Rights Movement. Look at them, then answer these. Then trace your own footsteps: What is important to you? What will be your legacy?</p>
     <div class="sftw-grid">
       <div>
         <div class="q"><h3>See</h3><p>What do you see on this object?</p></div>
@@ -302,6 +360,10 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
       <li>Roswell Historical Society</li>
       <li>National Center for Civil and Human Rights</li>
       <li>Smithsonian</li>
+      <li>Smithsonian Atlanta Regional Council</li>
+      <li>John Lewis Elementary School</li>
+      <li>Fulton County Registration &amp; Elections</li>
+      <li>Library of Congress</li>
       <li>Dunbar High School</li>
     </ul>
   </div>
@@ -319,6 +381,6 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
   </div>
 </section>
 
-<footer><div class="wrap">Sole Purpose: The Good Trouble Project · Innovation Academy</div></footer>
+<footer><div class="wrap">Sole Purpose: The Good Trouble Project · Innovation Academy · Fulton County Schools</div></footer>
 </body>
 </html>
