@@ -34,6 +34,7 @@ nav a:hover{background:#000;color:var(--y)}
 /* ---------- HERO ---------- */
 .hero{padding:clamp(40px,7vw,90px) 0 0;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,60px);align-items:center}
+.tagline{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--y);font-size:clamp(22px,2.6vw,34px);line-height:1.15;margin:clamp(16px,2vw,24px) 0 0;max-width:22em}
 .hero h1{font-size:clamp(46px,6.6vw,96px);line-height:.95}
 .hero h1 span{display:block}
 .hero h1 .a{color:#fff}
@@ -49,11 +50,12 @@ nav a:hover{background:#000;color:var(--y)}
 
 /* ---------- FOUNDERS ---------- */
 .founders{padding:clamp(48px,7vw,90px) 0 clamp(48px,7vw,90px);border-top:3px solid var(--y)}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:clamp(16px,3vw,32px)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(16px,3vw,32px)}
 .fcard .photo{aspect-ratio:4/5;transform:none!important}
 .fcard h3{font-size:clamp(26px,3vw,36px);color:var(--y);margin-top:14px}
 .fcard .role{font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#ddd;margin-top:6px}
 .fcard p{color:var(--mut);font-size:16px;margin-top:6px}
+.fcard .lbl{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:15px;color:var(--y);margin-top:18px}
 
 /* ---------- QUOTE ---------- */
 .quote{background:var(--y);color:#000;padding:clamp(48px,8vw,100px) 0}
@@ -121,6 +123,14 @@ nav a:hover{background:#000;color:var(--y)}
 .ask b{display:block;font-family:var(--head);font-weight:400;font-size:34px;text-transform:uppercase;line-height:1}
 .closer .tag{margin-top:clamp(32px,5vw,56px);font-weight:800;font-size:clamp(20px,2.4vw,28px)}
 footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.built{position:relative;display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1.5px solid var(--y);border-radius:99px;color:var(--y);font-weight:800;text-decoration:none;overflow:hidden;isolation:isolate;transition:color .3s,transform .3s}
+.built::before{content:"";position:absolute;inset:0;background:var(--y);transform:translateX(-101%);transition:transform .4s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.built .arr{display:inline-block;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.built:hover,.built:focus-visible{color:#000;transform:translateY(-2px)}
+.built:hover::before,.built:focus-visible::before{transform:none}
+.built:hover .arr,.built:focus-visible .arr{transform:translate(4px,-4px) rotate(8deg)}
+@media (prefers-reduced-motion:reduce){.built,.built::before,.built .arr{transition:none}}
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width:860px){
@@ -165,7 +175,8 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
   <div class="wrap">
     <div>
       <h1><span class="a">Sole Purpose:</span><span class="b">The Good Trouble</span><span class="b">Project</span></h1>
-      <p class="lede">We are a design team at <b>Innovation Academy</b> examining the Civil Rights Movement and how one person can make a difference. We identify “Good Trouble” and build a legacy rooted in the life of Congressman John Lewis and the impact of the individual.</p>
+      <p class="tagline">We are bridging the gap between education and action by providing equal access and opportunity to all communities.</p>
+    <p class="lede">We examine the Civil Rights Movement and how one person can make a difference. We identify “Good Trouble” and build a legacy rooted in the life of Congressman John Lewis and the impact of the individual.</p>
     </div>
 
     <!-- LOGO -->
@@ -220,26 +231,35 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
 <section class="founders" id="founders">
   <div class="wrap">
     <h2 class="sec-title">Meet the Founders</h2>
-    <p class="sec-sub">Sole Purpose started with a small group of Innovation Academy students and grew to over 40 members in under a year.</p>
-    <!-- Duplicate or delete a .fcard per founder. Swap the .photo text for <img src="name.jpg" alt="Name"> -->
+    <p class="sec-sub">Three founders started Sole Purpose. Our chartering chapter began with 15 students and has grown to as many as 40 this year.</p>
+    <!-- Swap each .photo text for <img src="name.jpg" alt="Name"> and replace the placeholder text -->
     <div class="fgrid">
       <div class="fcard">
         <div class="photo">Photo</div>
-        <h3>Founder Name</h3>
-        <div class="role">Co-Founder</div>
-        <p>One or two sentences: their why, and what they started this for.</p>
+        <div class="role">Student Founder</div>
+        <h3>Laryn Russell</h3>
+        <h4 class="lbl">Mission</h4>
+        <p>Their own mission statement: why they do this, and what they see for Good Trouble.</p>
+        <h4 class="lbl">Biography</h4>
+        <p>Who they are, what they’ve done outside Good Trouble, and what they’ve contributed to it.</p>
       </div>
       <div class="fcard">
         <div class="photo">Photo</div>
-        <h3>Founder Name</h3>
-        <div class="role">Co-Founder</div>
-        <p>One or two sentences: their why, and what they started this for.</p>
+        <div class="role">Teacher Founder</div>
+        <h3>Ms. Sussman</h3>
+        <h4 class="lbl">Mission</h4>
+        <p>Their own mission statement: why they do this, and what they see for Good Trouble.</p>
+        <h4 class="lbl">Biography</h4>
+        <p>Who they are, what they’ve done outside Good Trouble, and what they’ve contributed to it.</p>
       </div>
       <div class="fcard">
         <div class="photo">Photo</div>
-        <h3>Founder Name</h3>
-        <div class="role">Co-Founder</div>
-        <p>One or two sentences: their why, and what they started this for.</p>
+        <div class="role">Co-Founder · Student</div>
+        <h3>Colby Gallow</h3>
+        <h4 class="lbl">Mission</h4>
+        <p>Their own mission statement: why they do this, and what they see for Good Trouble.</p>
+        <h4 class="lbl">Biography</h4>
+        <p>Who they are, what they’ve done outside Good Trouble, and what they’ve contributed to it.</p>
       </div>
     </div>
   </div>
@@ -259,7 +279,7 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
     <div class="numgrid">
       <div class="num big"><b>118</b><span>new student voters registered with the League of Women Voters and Fulton County Voter Registration</span></div>
       <div class="num mid"><b>130</b><span>fifth graders taught with lessons we wrote ourselves</span></div>
-      <div class="num sm"><b>40+</b><span>student members, grown in under a year</span></div>
+      <div class="num sm"><b>40</b><span>student members this year, up from 15 chartering members</span></div>
       <div class="num sm"><b>6</b><span>students worked 4 polling places on Nov 3</span></div>
       <div class="num sm"><b>1st</b><span>school in Fulton County picked for the STEP program</span></div>
     </div>
@@ -390,6 +410,6 @@ footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset
   </div>
 </section>
 
-<footer><div class="wrap">Sole Purpose: The Good Trouble Project · Innovation Academy · Fulton County Schools</div></footer>
+<footer><div class="wrap"><span>Sole Purpose: The Good Trouble Project · Innovation Academy · Fulton County Schools</span><a class="built" href="https://kingfarooq.github.io/" target="_blank" rel="noopener">Built by Farooq <span class="arr" aria-hidden="true">↗</span></a></div></footer>
 </body>
 </html>
