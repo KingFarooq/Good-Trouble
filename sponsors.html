@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sponsors | Sole Purpose: The Good Trouble Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --y:#FFD21F; --y2:#FFE680; --ink:#000; --paper:#F6F1DE; --mut:#B9B9B9; --line:#2a2a2a;
+  --head:Anton,Impact,"Arial Narrow Bold",sans-serif;
+  --body:"Libre Franklin",system-ui,-apple-system,Segoe UI,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:#fff;font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;line-height:.98;letter-spacing:.01em;text-transform:uppercase}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+[id]{scroll-margin-top:70px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:10;background:var(--y);color:#000;padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:54px}
+nav b{font-family:var(--head);font-weight:400;font-size:20px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{font-weight:800;font-size:14px;text-decoration:none;padding:6px 12px;border-radius:99px;white-space:nowrap}
+nav a:hover{background:#000;color:var(--y)}
+
+footer{background:#000;color:#777;padding:26px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.built{position:relative;display:inline-block;font:inherit;color:#fff;text-decoration:underline;text-underline-offset:3px}
+.built::before,.built::after{content:attr(data-text);position:absolute;left:0;top:0;opacity:0;pointer-events:none;text-decoration:underline}
+.built:hover,.built:focus-visible{color:var(--y)}
+.built:hover::before,.built:focus-visible::before{opacity:1;color:var(--y);animation:g1 .6s steps(2,end) infinite}
+.built:hover::after,.built:focus-visible::after{opacity:1;color:#3ef;animation:g2 .6s steps(2,end) infinite}
+@keyframes g1{0%{clip-path:inset(0 0 70% 0);transform:translate(-3px,0)}20%{clip-path:inset(40% 0 30% 0);transform:translate(3px,0)}40%{clip-path:inset(75% 0 0 0);transform:translate(-2px,1px)}60%{clip-path:inset(10% 0 60% 0);transform:translate(3px,-1px)}80%{clip-path:inset(50% 0 20% 0);transform:translate(-3px,0)}100%{clip-path:inset(0 0 70% 0);transform:translate(0)}}
+@keyframes g2{0%{clip-path:inset(60% 0 10% 0);transform:translate(3px,0)}25%{clip-path:inset(0 0 80% 0);transform:translate(-3px,1px)}50%{clip-path:inset(30% 0 40% 0);transform:translate(2px,-1px)}75%{clip-path:inset(80% 0 0 0);transform:translate(-3px,0)}100%{clip-path:inset(60% 0 10% 0);transform:translate(0)}}
+@media (prefers-reduced-motion:reduce){.built::before,.built::after{animation:none!important;opacity:0!important}}
+
+
+.page{padding:clamp(40px,7vw,90px) 0 clamp(60px,9vw,120px)}
+.page h1{font-size:clamp(46px,8vw,110px);color:var(--y)}
+.page .sec-sub{margin-top:14px}
+nav a[aria-current]{background:#000;color:var(--y)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(16px,2.5vw,28px);margin-top:clamp(28px,4vw,50px)}
+.sp{border-top:3px solid var(--y);padding-top:14px}
+.logo-slot{aspect-ratio:16/10;background:#fff;color:#777;border-radius:6px;display:grid;place-items:center;padding:14px;font-size:14px}
+.logo-slot img{max-width:100%;max-height:100%;object-fit:contain}
+.sp h3{font-size:clamp(20px,2vw,26px);margin-top:12px;line-height:1.05}
+
+@media (max-width:860px){nav b{display:none}nav .wrap{justify-content:center}nav a{font-size:13px;padding:6px 9px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <b>Sole Purpose</b>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="index.html#founders">Founders</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#ncss">National Stage</a>
+      <a href="sponsors.html" aria-current="page">Sponsors</a>
+      <a href="gallery.html">Gallery</a>
+    </div>
+  </div>
+</nav>
+<main class="page"><div class="wrap">
+  <h1>Sponsors &amp; Partners</h1>
+  <p class="sec-sub">None of this happens alone. Thank you to the organizations that make Good Trouble possible.</p>
+  <!-- Replace each "Logo" text with <img src="logos/name.png" alt="Organization name"> (the slot is white so any logo shows) -->
+  <div class="sgrid">
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Fulton County Schools Teaching Museums</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Atlanta History Center</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Oakland Cemetery</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>League of Women Voters</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Fulton County Voter Registration</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Roswell Historical Society</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>National Center for Civil and Human Rights</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Smithsonian</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Smithsonian Atlanta Regional Council</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>John Lewis Elementary School</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Fulton County Registration &amp; Elections</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Library of Congress</h3></div>
+    <div class="sp"><div class="logo-slot">Logo</div><h3>Dunbar High School</h3></div>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>Sole Purpose · Innovation Academy · Fulton County Schools</span><a class="built" data-text="Built by Farooq" href="https://kingfarooq.github.io/" target="_blank" rel="noopener">Built by Farooq</a></div></footer>
+</body>
+</html>
